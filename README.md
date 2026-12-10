@@ -4,6 +4,17 @@ A BetterDiscord theme with a neon Vice City sunset: royal blue, violet and hot p
 
 **Author:** ma2su
 
+## Screenshots
+
+**Friends page**
+![Friends page](screenshots/friends.webp)
+
+**Server channel**
+![Server channel](screenshots/server.webp)
+
+**Settings**
+![Settings](screenshots/settings.png)
+
 ## Features
 
 - **Bento layout**: server bar, channel list, main page and user panel are separate floating glass cards, all aligned on the same baseline.
